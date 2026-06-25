@@ -1,0 +1,48 @@
+:root {
+  --paper: #f4f6f8;
+  --paper-line: #d7dee4;
+  --ink: #1b2430;
+  --ink-soft: #4b5566;
+  --accent: #e0973d;
+  --accent-deep: #c97d24;
+  --done: #2f6f62;
+  --done-bg: #e3efec;
+  --danger: #c0463c;
+  --card-bg: #ffffff;
+  --shadow: 0 1px 2px rgba(27, 36, 48, 0.06), 0 4px 12px rgba(27, 36, 48, 0.06);
+
+  --font-display: 'IBM Plex Mono', monospace;
+  --font-body: 'Inter', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink);
+  background-color: var(--paper);
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 27px,
+      var(--paper-line) 28px
+    );
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-deep);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
